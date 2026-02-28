@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body style="overflow: hidden;">
+    <!-- Loading Animation -->
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <h2>Smart<span>Cafe</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="search-container">
+                <input type="text" class="search-input" id="search-input" placeholder="Search...">
+            </div>
+            <div class="nav-icons">
+                <a href="#" id="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-user"></i></a>
+            </div>
+            <div class="menu-btn" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>Experience the <span class="typing-text"></span></h1>
+            <p>Taste the boldest flavors in town with our premium coffees and exquisite dishes.</p>
+            <a href="#menu" class="btn primary-btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>About <span>Us</span></h2>
+        </div>
+        <div class="about-content">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800"
+                    alt="Cafe Interior">
+            </div>
+            <div class="about-text glassmorphism">
+                <h3>Our Story</h3>
+                <p>Welcome to Smart Cafe, where technology meets culinary excellence. We craft our beverages and dishes
+                    with the finest ingredients, bold flavors, and a touch of modern innovation.</p>
+                <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="section-title">
+            <h2>Our <span>Menu</span></h2>
+        </div>
+        <div class="menu-container">
+            <!-- Menu Cards -->
+            <div class="menu-card glassmorphism">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=600"
+                    alt="Espresso">
+                <div class="menu-info">
+                    <h3>Dark Espresso</h3>
+                    <p>Strong, bold, and crafted to wake you up.</p>
+                    <span class="price">$4.99</span>
+                    <button class="btn btn-sm">Order Now</button>
+                </div>
+            </div>
+            <div class="menu-card glassmorphism">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=600"
+                    alt="Burger">
+                <div class="menu-info">
+                    <h3>Spicy Inferno Burger</h3>
+                    <p>Flame-grilled with a kick of our signature spicy sauce.</p>
+                    <span class="price">$12.99</span>
+                    <button class="btn btn-sm">Order Now</button>
+                </div>
+            </div>
+            <div class="menu-card glassmorphism">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&q=80&w=600"
+                    alt="Dessert">
+                <div class="menu-info">
+                    <h3>Lava Chocolate Cake</h3>
+                    <p>Rich, warm chocolate cake with a molten center.</p>
+                    <span class="price">$7.99</span>
+                    <button class="btn btn-sm">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="section-title">
+            <h2>Photo <span>Gallery</span></h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img
+                    src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=600"
+                    alt="Coffee art"></div>
+            <div class="gallery-item"><img
+                    src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&q=80&w=600"
+                    alt="Cafe setup"></div>
+            <div class="gallery-item"><img
+                    src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=600"
+                    alt="Barista"></div>
+            <div class="gallery-item"><img
+                    src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&q=80&w=600"
+                    alt="Food"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Contact <span>Us</span></h2>
+        </div>
+        <div class="contact-container glassmorphism">
+            <form id="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder=" ">
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder=" ">
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="5" required placeholder=" "></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <div id="form-message" class="form-message"></div>
+                <button type="submit" class="btn primary-btn btn-block">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Smart<span>Cafe</span></h2>
+                <p>Bold tastes for bold minds.</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="modal-overlay active">
+        <div class="modal-content glassmorphism">
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-target="login-form">Login</button>
+                <button class="auth-tab" data-target="signup-form">Sign Up</button>
+            </div>
+
+            <form id="login-form" class="auth-form active">
+                <h3>Welcome Back</h3>
+                <div class="input-group">
+                    <input type="email" required placeholder=" ">
+                    <label>Email</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" required placeholder=" ">
+                    <label>Password</label>
+                </div>
+                <button type="submit" class="btn primary-btn btn-block">Login</button>
+            </form>
+
+            <form id="signup-form" class="auth-form">
+                <h3>Create Account</h3>
+                <div class="input-group">
+                    <input type="text" required placeholder=" ">
+                    <label>Full Name</label>
+                </div>
+                <div class="input-group">
+                    <input type="email" required placeholder=" ">
+                    <label>Email</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" required placeholder=" ">
+                    <label>Password</label>
+                </div>
+                <button type="submit" class="btn primary-btn btn-block">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
